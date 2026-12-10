@@ -1,15 +1,19 @@
-
-// Selecteer alle kleurkaarten
 const colorCards = document.querySelectorAll(".color-card");
 
-// Voeg een klikinteractie toe aan iedere kaart
+function toggleCard(card) {
+  const isOpen = card.classList.toggle("active");
+  card.setAttribute("aria-expanded", String(isOpen));
+}
+
 colorCards.forEach((card) => {
-
   card.addEventListener("click", () => {
-
-    // Wissel de actieve status aan of uit
-    card.classList.toggle("active");
-
+    toggleCard(card);
   });
 
+  card.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      toggleCard(card);
+    }
+  });
 });
