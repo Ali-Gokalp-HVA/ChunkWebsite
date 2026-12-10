@@ -1,100 +1,198 @@
-
 <!DOCTYPE html>
 <html lang="nl">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>The Power of Color</title>
-
-    <!-- CSS -->
-    <link rel="stylesheet" href="./style.css">
-
-    <!-- JavaScript -->
-    <script src="./script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ontdek de psychologie achter twaalf kleuren.">
+  <title>The Power of Color</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 
 <body>
+  <header class="site-header">
+    <p class="eyebrow">KLEURPSYCHOLOGIE</p>
+    <h1>The Power of Color</h1>
+    <p>Ontdek de psychologie achter kleuren</p>
+  </header>
 
-    <header>
-        <h1>The Power of Color</h1>
-        <p>Ontdek de psychologie achter kleuren</p>
-    </header>
+  <main>
+    <section class="intro">
+      <h2>Meer dan zes kleuren</h2>
+      <p>
+        Kleuren kunnen invloed hebben op hoe we iets ervaren, beoordelen en voelen.
+        Tik op een kleur om meer te ontdekken over de associaties en toepassingen.
+      </p>
+    </section>
 
-    <main>
+    <section class="colors" aria-label="Overzicht van twaalf kleuren">
 
-        <section class="intro">
-            <h2>Meer dan zes kleuren</h2>
+      <article class="color-card" tabindex="0" role="button" aria-expanded="false">
+        <div class="color-swatch red" aria-hidden="true"></div>
+        <div class="color-info">
+          <h3>Rood</h3>
+          <p class="summary">Passie, energie en urgentie.</p>
+          <div class="color-detail">
+            <p>Rood trekt snel de aandacht en wordt verbonden met liefde, verlangen, woede en gevaar.</p>
+            <p><strong>In ontwerp:</strong> merken en campagnes gebruiken rood om energie uit te stralen of aandacht te trekken. Het wordt ook gebruikt bij waarschuwingen en verkeerslichten.</p>
+          </div>
+          <span class="card-hint">Tik voor meer</span>
+        </div>
+      </article>
 
-            <p>
-                Kleuren beïnvloeden hoe we dingen ervaren,
-                beoordelen en voelen. Ontdek hieronder
-                nog meer kleuren en hun betekenissen.
-            </p>
-        </section>
+      <article class="color-card" tabindex="0" role="button" aria-expanded="false">
+        <div class="color-swatch blue" aria-hidden="true"></div>
+        <div class="color-info">
+          <h3>Blauw</h3>
+          <p class="summary">Rust, vertrouwen en stabiliteit.</p>
+          <div class="color-detail">
+            <p>Blauw wordt vaak geassocieerd met kalmte, betrouwbaarheid en professionaliteit. Donkerblauw kan kracht en intelligentie uitstralen.</p>
+            <p><strong>In ontwerp:</strong> bedrijven gebruiken blauw regelmatig in logo's en huisstijlen om vertrouwen en een professionele uitstraling over te brengen.</p>
+          </div>
+          <span class="card-hint">Tik voor meer</span>
+        </div>
+      </article>
 
-        <section class="colors">
+      <article class="color-card" tabindex="0" role="button" aria-expanded="false">
+        <div class="color-swatch orange" aria-hidden="true"></div>
+        <div class="color-info">
+          <h3>Oranje</h3>
+          <p class="summary">Vrolijkheid, energie en actie.</p>
+          <div class="color-detail">
+            <p>Oranje wordt gekoppeld aan enthousiasme, plezier en avontuur. De kleur kan een actieve en uitnodigende indruk geven.</p>
+            <p><strong>In ontwerp:</strong> oranje wordt onder andere gebruikt voor opvallende knoppen en marketing om de aandacht te trekken en actie aan te moedigen.</p>
+          </div>
+          <span class="card-hint">Tik voor meer</span>
+        </div>
+      </article>
 
-            <!-- Paars -->
-            <article class="color-card">
-                <div class="color-swatch purple"></div>
+      <article class="color-card" tabindex="0" role="button" aria-expanded="false">
+        <div class="color-swatch yellow" aria-hidden="true"></div>
+        <div class="color-info">
+          <h3>Geel</h3>
+          <p class="summary">Optimisme, warmte en creativiteit.</p>
+          <div class="color-detail">
+            <p>Geel wordt geassocieerd met positiviteit en warmte. Volgens de spreker kan de kleur logisch nadenken en creativiteit stimuleren. Geel kan ook waarschuwen voor gevaar.</p>
+            <p><strong>In ontwerp:</strong> geel wordt gebruikt om een vrolijke, opvallende of waarschuwende boodschap over te brengen.</p>
+          </div>
+          <span class="card-hint">Tik voor meer</span>
+        </div>
+      </article>
 
-                <div class="color-info">
-                    <h3>Paars</h3>
-                    <p>
-                        Wordt geassocieerd met luxe,
-                        creativiteit en spiritualiteit.
-                    </p>
-                </div>
-            </article>
+      <article class="color-card" tabindex="0" role="button" aria-expanded="false">
+        <div class="color-swatch green" aria-hidden="true"></div>
+        <div class="color-info">
+          <h3>Groen</h3>
+          <p class="summary">Natuur, groei en vernieuwing.</p>
+          <div class="color-detail">
+            <p>Groen wordt vaak verbonden met natuur, leven, gezondheid en rust. In verschillende culturen kan groen ook staan voor geluk, een nieuw begin of voorspoed.</p>
+            <p><strong>In ontwerp:</strong> merken gebruiken groen om natuur, gezondheid en duurzaamheid uit te stralen.</p>
+          </div>
+          <span class="card-hint">Tik voor meer</span>
+        </div>
+      </article>
 
-            <!-- Bruin -->
-            <article class="color-card">
-                <div class="color-swatch brown"></div>
+      <article class="color-card" tabindex="0" role="button" aria-expanded="false">
+        <div class="color-swatch purple" aria-hidden="true"></div>
+        <div class="color-info">
+          <h3>Paars</h3>
+          <p class="summary">Luxe, creativiteit en spiritualiteit.</p>
+          <div class="color-detail">
+            <p>Paars wordt in het onderzoek gekoppeld aan luxe, status, verfijning, creativiteit en spiritualiteit.</p>
+            <p><strong>In ontwerp:</strong> merken kunnen paars gebruiken om een creatieve, bijzondere of luxueuze uitstraling te creëren.</p>
+          </div>
+          <span class="card-hint">Tik voor meer</span>
+        </div>
+      </article>
 
-                <div class="color-info">
-                    <h3>Bruin</h3>
-                    <p>
-                        Staat vaak voor natuur,
-                        stabiliteit en comfort.
-                    </p>
-                </div>
-            </article>
+      <article class="color-card" tabindex="0" role="button" aria-expanded="false">
+        <div class="color-swatch pink" aria-hidden="true"></div>
+        <div class="color-info">
+          <h3>Roze</h3>
+          <p class="summary">Zorg, compassie en zachtheid.</p>
+          <div class="color-detail">
+            <p>Roze wordt geassocieerd met zorg, medeleven en compassie. De kleur kan een zachte en kalmerende indruk geven.</p>
+            <p><strong>In ontwerp:</strong> roze kan worden ingezet wanneer een vriendelijke, zorgzame of zachte uitstraling gewenst is.</p>
+          </div>
+          <span class="card-hint">Tik voor meer</span>
+        </div>
+      </article>
 
-            <!-- Roze -->
-            <article class="color-card">
-                <div class="color-swatch pink"></div>
+      <article class="color-card" tabindex="0" role="button" aria-expanded="false">
+        <div class="color-swatch brown" aria-hidden="true"></div>
+        <div class="color-info">
+          <h3>Bruin</h3>
+          <p class="summary">Aarde, stabiliteit en comfort.</p>
+          <div class="color-detail">
+            <p>Bruin wordt verbonden met de aarde, warmte, stabiliteit en comfort.</p>
+            <p><strong>In ontwerp:</strong> bruin en aardetinten worden gebruikt om een natuurlijke, warme en vertrouwde uitstraling te creëren.</p>
+          </div>
+          <span class="card-hint">Tik voor meer</span>
+        </div>
+      </article>
 
-                <div class="color-info">
-                    <h3>Roze</h3>
-                    <p>
-                        Wordt vaak gekoppeld aan zorg,
-                        zachtheid en compassie.
-                    </p>
-                </div>
-            </article>
+      <article class="color-card" tabindex="0" role="button" aria-expanded="false">
+        <div class="color-swatch white" aria-hidden="true"></div>
+        <div class="color-info">
+          <h3>Wit</h3>
+          <p class="summary">Puurheid, eenvoud en reinheid.</p>
+          <div class="color-detail">
+            <p>In westerse contexten wordt wit vaak gekoppeld aan puurheid, vrede en onschuld. In veel Oost-Aziatische culturen kan wit juist met rouw en de dood worden geassocieerd.</p>
+            <p><strong>In ontwerp:</strong> wit wordt gebruikt voor een minimalistische, frisse of schone uitstraling. De betekenis verschilt per cultuur.</p>
+          </div>
+          <span class="card-hint">Tik voor meer</span>
+        </div>
+      </article>
 
-            <!-- Grijs -->
-            <article class="color-card">
-                <div class="color-swatch gray"></div>
+      <article class="color-card" tabindex="0" role="button" aria-expanded="false">
+        <div class="color-swatch black" aria-hidden="true"></div>
+        <div class="color-info">
+          <h3>Zwart</h3>
+          <p class="summary">Elegantie, macht en rouw.</p>
+          <div class="color-detail">
+            <p>Zwart wordt in veel westerse contexten geassocieerd met elegantie, verfijning en autoriteit, maar ook met rouw en verlies.</p>
+            <p><strong>In ontwerp:</strong> zwart wordt vaak gebruikt om een krachtige, stijlvolle of luxueuze uitstraling te creëren.</p>
+          </div>
+          <span class="card-hint">Tik voor meer</span>
+        </div>
+      </article>
 
-                <div class="color-info">
-                    <h3>Grijs</h3>
-                    <p>
-                        Wordt geassocieerd met neutraliteit
-                        en professionaliteit.
-                    </p>
-                </div>
-            </article>
+      <article class="color-card" tabindex="0" role="button" aria-expanded="false">
+        <div class="color-swatch gray" aria-hidden="true"></div>
+        <div class="color-info">
+          <h3>Grijs</h3>
+          <p class="summary">Neutraliteit en professionaliteit.</p>
+          <div class="color-detail">
+            <p>Grijs wordt vaak gezien als neutraal, professioneel en tijdloos. Bij overmatig gebruik kan de kleur ook een sombere of afstandelijke indruk geven.</p>
+            <p><strong>In ontwerp:</strong> grijs kan rust en neutraliteit brengen, bijvoorbeeld in zakelijke of minimalistische ontwerpen.</p>
+          </div>
+          <span class="card-hint">Tik voor meer</span>
+        </div>
+      </article>
 
-        </section>
+      <article class="color-card" tabindex="0" role="button" aria-expanded="false">
+        <div class="color-swatch silver" aria-hidden="true"></div>
+        <div class="color-info">
+          <h3>Zilver</h3>
+          <p class="summary">Moderniteit en technologie.</p>
+          <div class="color-detail">
+            <p>Zilver wordt in het onderzoek gekoppeld aan moderniteit, technologie en innovatie.</p>
+            <p><strong>In ontwerp:</strong> zilver kan worden gebruikt om producten een moderne, technische of verfijnde uitstraling te geven.</p>
+          </div>
+          <span class="card-hint">Tik voor meer</span>
+        </div>
+      </article>
 
-    </main>
+    </section>
 
-    <footer>
-        <p>The Power of Color – Kleurpsychologie</p>
-    </footer>
+    <p class="note">
+      Kleurassociaties zijn geen vaste regels. De betekenis die iemand aan een kleur geeft,
+      kan verschillen door persoonlijke ervaringen en culturele achtergrond.
+    </p>
+  </main>
 
+  <footer>
+    <p>The Power of Color – Kleurpsychologie</p>
+  </footer>
 </body>
 </html>
