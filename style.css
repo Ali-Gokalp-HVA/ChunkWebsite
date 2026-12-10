@@ -1,141 +1,212 @@
-
-/* Algemene instellingen */
-
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
+:root {
+  --page: #f7f5f0;
+  --text: #222;
+  --muted: #666;
+  --card: #fff;
+  --accent: #8e44ad;
+}
+
 body {
   font-family: Arial, sans-serif;
-  background: #f7f5f0;
-  color: #222;
+  background: var(--page);
+  color: var(--text);
   line-height: 1.5;
 }
 
 /* Header */
-
-header {
+.site-header {
   text-align: center;
-  padding: 40px 20px 30px;
+  padding: 42px 20px 28px;
 }
 
-header h1 {
-  font-size: 32px;
+.eyebrow {
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
   margin-bottom: 10px;
 }
 
-header p {
+header h1 {
+  font-size: clamp(29px, 8vw, 40px);
+  margin-bottom: 8px;
+}
+
+header p:last-child {
   font-size: 15px;
-  color: #666;
+  color: var(--muted);
 }
 
 /* Introductie */
-
 .intro {
-  padding: 20px;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 18px 22px 24px;
   text-align: center;
 }
 
 .intro h2 {
   font-size: 22px;
-  margin-bottom: 10px;
+  margin-bottom: 9px;
 }
 
 .intro p {
   font-size: 15px;
   color: #555;
-  max-width: 500px;
-  margin: 0 auto;
 }
 
 /* Kleurenoverzicht */
-
 .colors {
-  padding: 20px;
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 15px;
-  max-width: 600px;
+  width: min(100%, 900px);
   margin: 0 auto;
+  padding: 12px 18px 20px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
 }
 
-/* Kleurkaarten */
-
 .color-card {
-  background: white;
+  min-width: 0;
+  background: var(--card);
   border-radius: 16px;
   overflow: hidden;
   box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
   cursor: pointer;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
+  outline-offset: 3px;
+}
+
+.color-card:focus-visible {
+  outline: 3px solid var(--accent);
 }
 
 .color-card:hover {
-  transform: translateY(-3px);
+  transform: translateY(-2px);
 }
 
 .color-card.active {
-  transform: scale(1.03);
-  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.13);
 }
-
-/* Kleurvlakken */
 
 .color-swatch {
-  height: 110px;
+  height: 100px;
 }
-
-.purple {
-  background: #8E44AD;
-}
-
-.brown {
-  background: #A56A43;
-}
-
-.pink {
-  background: #F4A6B8;
-}
-
-.gray {
-  background: #808080;
-}
-
-/* Kleurinformatie */
 
 .color-info {
-  padding: 15px;
+  padding: 13px 14px 14px;
 }
 
 .color-info h3 {
   font-size: 18px;
-  margin-bottom: 5px;
+  margin-bottom: 4px;
 }
 
-.color-info p {
+.summary {
   font-size: 13px;
-  color: #666;
+  color: var(--muted);
+}
+
+.color-detail {
+  display: none;
+  padding-top: 11px;
+  margin-top: 10px;
+  border-top: 1px solid #eee;
+  font-size: 13px;
+  color: #555;
+}
+
+.color-detail p + p {
+  margin-top: 8px;
+}
+
+.color-card.active .color-detail {
+  display: block;
+}
+
+.card-hint {
+  display: inline-block;
+  margin-top: 10px;
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.color-card.active .card-hint {
+  font-size: 0;
+}
+
+.color-card.active .card-hint::after {
+  content: "Tik om te sluiten";
+  font-size: 11px;
+}
+
+/* Kleurvlakken */
+.red { background: #e53935; }
+.blue { background: #2878c8; }
+.orange { background: #f28c28; }
+.yellow { background: #f5d328; }
+.green { background: #39965b; }
+.purple { background: #8e44ad; }
+.pink { background: #e99bb8; }
+.brown { background: #95613f; }
+.white { background: #f4f4f4; border-bottom: 1px solid #eee; }
+.black { background: #242424; }
+.gray { background: #929292; }
+.silver { background: linear-gradient(135deg, #e4e7eb, #aeb6c0, #f7f8fa); }
+
+/* Nuance */
+.note {
+  max-width: 650px;
+  margin: 4px auto 24px;
+  padding: 0 22px;
+  color: #777;
+  font-size: 12px;
+  text-align: center;
 }
 
 /* Footer */
-
 footer {
   text-align: center;
-  padding: 30px 20px;
+  padding: 25px 20px 32px;
   color: #888;
   font-size: 12px;
 }
 
-/* Mobiele weergave */
-
-@media (max-width: 350px) {
+@media (min-width: 650px) {
   .colors {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
   }
 
-  header h1 {
-    font-size: 27px;
+  .color-swatch {
+    height: 125px;
+  }
+}
+
+@media (max-width: 360px) {
+  .colors {
+    gap: 10px;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .color-info {
+    padding: 11px;
+  }
+
+  .color-swatch {
+    height: 82px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .color-card {
+    transition: none;
   }
 }
