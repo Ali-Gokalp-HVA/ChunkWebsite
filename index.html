@@ -189,6 +189,94 @@
       Kleurassociaties zijn geen vaste regels. De betekenis die iemand aan een kleur geeft,
       kan verschillen door persoonlijke ervaringen en culturele achtergrond.
     </p>
+
+    <section class="albers-cta" aria-label="Verdieping over Interaction of Color">
+      <p class="eyebrow">NOG MEER ONTDEKKEN?</p>
+      <h2>Kleur is meer dan wat je ziet.</h2>
+      <p>Ontdek hoe Josef Albers laat zien dat onze ogen kleuren op verrassende manieren waarnemen.</p>
+      <a class="albers-link" href="#interaction-of-color">Ontdek Interaction of Color <span aria-hidden="true">→</span></a>
+    </section>
+
+
+    <section class="albers-intro" id="interaction-of-color">
+      <p class="eyebrow">VERDIEPING · JOSEF ALBERS</p>
+      <h2>Ontdek <em>Interaction of Color</em></h2>
+      <p>Lezen over kleur is één ding. Maar wat gebeurt er als je zelf gaat kijken, vergelijken en experimenteren? Probeer de voorbeelden hieronder en ontdek hoe je ogen kleuren kunnen ervaren.</p>
+      <p class="albers-credit">Gebaseerd op de kleuroefeningen en inzichten uit <em>Interaction of Color</em> van Josef Albers.</p>
+    </section>
+
+    <section class="albers-grid" aria-label="Interactieve kleurexperimenten van Josef Albers">
+      <article class="albers-card">
+        <div class="albers-card-head"><span class="experiment-number">01</span><div><h3>Eén kleur, andere achtergrond</h3><p>Dezelfde kleur kan er anders uitzien door de achtergrond.</p></div></div>
+        <div class="demo-bg-switch" id="backgroundDemo">
+          <div class="bg-sample bg-light"><span class="same-square"></span><small>Lichte achtergrond</small></div>
+          <div class="bg-sample bg-dark"><span class="same-square"></span><small>Donkere achtergrond</small></div>
+        </div>
+        <p class="demo-caption">De twee middelste vierkanten hebben exact dezelfde kleur. Kijk je toch naar twee verschillende tinten?</p>
+      </article>
+
+      <article class="albers-card">
+        <div class="albers-card-head"><span class="experiment-number">02</span><div><h3>De illusie van transparantie</h3><p>Overlapping kan een doorzichtige kleurlaag suggereren.</p></div></div>
+        <div class="transparency-demo" aria-label="Gekleurde vormen overlappen en lijken transparant"><span class="trans-shape trans-one"></span><span class="trans-shape trans-two"></span><span class="trans-shape trans-three"></span></div>
+        <p class="demo-caption">De vlakken zijn niet echt transparant. Door de overlap en kleurverhoudingen lijkt het alsof je door de ene kleur heen kijkt.</p>
+      </article>
+
+      <article class="albers-card">
+        <div class="albers-card-head"><span class="experiment-number">03</span><div><h3>Licht mengen of verf mengen?</h3><p>De manier waarop kleuren mengen maakt verschil.</p></div></div>
+        <div class="mix-demo">
+          <div class="mix-tabs" role="group" aria-label="Kies een soort kleurmenging"><button class="mix-tab active" type="button" data-mix="light" aria-pressed="true">Licht (RGB)</button><button class="mix-tab" type="button" data-mix="pigment" aria-pressed="false">Pigment (CMY)</button></div>
+          <div class="mix-stage light-mix" id="mixStage"><span class="mix-circle mix-a"></span><span class="mix-circle mix-b"></span><span class="mix-circle mix-c"></span><b class="mix-center">WIT</b></div>
+          <p class="mix-result" id="mixResult">Bij het mengen van rood, groen en blauw licht ontstaat wit licht.</p>
+        </div>
+        <p class="demo-caption">Wissel tussen licht en pigment om het verschil te bekijken. Dit is een vereenvoudigde visuele weergave.</p>
+      </article>
+
+      <article class="albers-card">
+        <div class="albers-card-head"><span class="experiment-number">04</span><div><h3>Optische kleurmenging</h3><p>Kleine kleurvlakken kunnen op afstand samensmelten.</p></div></div>
+        <div class="optical-demo" id="opticalDemo" style="--dot-size: 7px" aria-label="Patroon van kleine gele en blauwe stippen"></div>
+        <label class="range-label" for="dotRange"><span>Grote stippen</span><span>Kleine stippen</span></label>
+        <input id="dotRange" type="range" min="3" max="18" value="7" step="1">
+        <p class="demo-caption">Maak de stippen kleiner. Vanaf een afstand kunnen geel en blauw optisch samenvloeien tot een groenige indruk.</p>
+      </article>
+
+      <article class="albers-card">
+        <div class="albers-card-head"><span class="experiment-number">05</span><div><h3>Het Bezold-effect</h3><p>Eén kleur veranderen kan het hele patroon anders laten lijken.</p></div></div>
+        <div class="bezold-demo bezold-blue" id="bezoldDemo" aria-label="Herhalend patroon met dezelfde kleine kleurvlakken en veranderende achtergrondkleur"><span></span></div>
+        <div class="demo-actions"><button type="button" class="small-demo-button active" data-bezold="blue" aria-pressed="true">Blauwe basis</button><button type="button" class="small-demo-button" data-bezold="cream" aria-pressed="false">Lichte basis</button></div>
+        <p class="demo-caption">De kleine oranje elementen blijven gelijk. Alleen de achtergrond verandert, waardoor het hele patroon een andere uitstraling krijgt.</p>
+      </article>
+
+      <article class="albers-card">
+        <div class="albers-card-head"><span class="experiment-number">06</span><div><h3>Kleurgrenzen en diepte</h3><p>Harde en zachte overgangen geven een andere ruimtelijke indruk.</p></div></div>
+        <div class="edge-demo hard-edge" id="edgeDemo"><span></span><span></span></div>
+        <div class="demo-actions"><button type="button" class="small-demo-button active" data-edge="hard" aria-pressed="true">Harde grens</button><button type="button" class="small-demo-button" data-edge="soft" aria-pressed="false">Zachte overgang</button></div>
+        <p class="demo-caption">Vergelijk de duidelijke scheiding met de zachte overgang. De manier waarop kleurvlakken elkaar raken beïnvloedt hoe je vormen en ruimte ervaart.</p>
+      </article>
+
+      <article class="albers-card">
+        <div class="albers-card-head"><span class="experiment-number">07</span><div><h3>Hoeveelheid en verhouding</h3><p>De hoeveelheid van een kleur bepaalt mede welke kleur overheerst.</p></div></div>
+        <div class="quantity-demo" aria-label="Verhouding tussen blauw en geel"><div class="quantity-blue" id="quantityBlue"></div><div class="quantity-yellow" id="quantityYellow"></div></div>
+        <label class="range-label" for="quantityRange"><span>Meer blauw</span><span>Meer geel</span></label>
+        <input id="quantityRange" type="range" min="10" max="90" value="50" step="5">
+        <p class="quantity-readout" id="quantityReadout">50% blauw · 50% geel</p>
+        <p class="demo-caption">Verander de verhouding. Dezelfde twee kleuren kunnen een heel andere compositie en nadruk opleveren.</p>
+      </article>
+
+      <article class="albers-card">
+        <div class="albers-card-head"><span class="experiment-number">08</span><div><h3>Trillende of verdwijnende grenzen</h3><p>Contrast en lichtwaarde beïnvloeden hoe duidelijk een rand zichtbaar is.</p></div></div>
+        <div class="boundary-demo boundary-contrast" id="boundaryDemo"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="demo-actions"><button type="button" class="small-demo-button active" data-boundary="contrast" aria-pressed="true">Sterk contrast</button><button type="button" class="small-demo-button" data-boundary="equal" aria-pressed="false">Bijna gelijke lichtwaarde</button></div>
+        <p class="demo-caption">Bij sterk contrast kunnen randen optisch gaan trillen. Bij vergelijkbare lichtwaarden kan de grens tussen kleuren juist minder zichtbaar worden.</p>
+      </article>
+    </section>
+
+    <section class="cmd-ending">
+      <p class="eyebrow">VAN KIJKEN NAAR ONTWERPEN</p>
+      <h2>Wat betekent dit voor jou als CMD'er?</h2>
+      <p>Kleurgebruik is meer dan het kiezen van mooie kleuren. Als ontwerper denk je na over hoe kleuren samenwerken, welke indruk ze oproepen en hoe mensen ze waarnemen.</p>
+      <p>De experimenten van Josef Albers laten zien dat een kleur nooit helemaal op zichzelf staat. De omgeving, verhoudingen, contrasten en hoeveelheid beïnvloeden hoe we een ontwerp ervaren.</p>
+      <p class="cmd-takeaway">Een goede ontwerper kiest kleuren daarom niet alleen op gevoel, maar denkt bewust na over het effect ervan.</p>
+    </section>
   </main>
 
   <footer>
